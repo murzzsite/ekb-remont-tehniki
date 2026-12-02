@@ -47,7 +47,7 @@ p{margin:0}
 .hero__claim{margin-top:22px;font-size:clamp(21px,2.1vw,26px);line-height:1.35;font-weight:600;max-width:30ch}
 .hero__sub{margin-top:14px;color:var(--mute);max-width:52ch}
 .hero__price{display:flex;align-items:center;gap:16px;margin-top:26px;padding:14px 18px 14px 14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;width:fit-content;max-width:100%}
-.hero__price b{font:500 clamp(28px,3vw,36px)/1 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--green-d)}
+.hero__price b{white-space:nowrap;font:500 clamp(28px,3vw,36px)/1 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--green-d)}
 .hero__price span{font-size:15px;line-height:1.35;color:var(--mute)}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
@@ -148,7 +148,7 @@ p{margin:0}
 .ticket__empty{color:var(--mute);font-size:16px}
 .ticket__title{font-weight:800;font-size:22px;line-height:1.2;letter-spacing:-.01em}
 .ticket__price{margin-top:12px;font-size:15.5px;line-height:1.45;color:var(--mute)}
-.ticket__price b{font:500 17px var(--mono);color:var(--green-d)}
+.ticket__price b{white-space:nowrap;font:500 17px var(--mono);color:var(--green-d)}
 .ticket__label{margin-top:18px;font-weight:700;font-size:15px}
 .ticket__list{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.5}
 .ticket__list li+li{margin-top:4px}
@@ -187,7 +187,7 @@ p{margin:0}
 .order{padding:clamp(64px,9vw,120px) 0;background:var(--ink);color:#fff}
 .order__grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px 64px;align-items:start}
 .order__text p{margin-top:16px;color:#C6D1CB;max-width:44ch}
-.order__price b{font:500 20px var(--mono);color:#7EE0B8}
+.order__price b{white-space:nowrap;font:500 20px var(--mono);color:#7EE0B8}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--paper);color:var(--ink);padding:clamp(20px,3vw,32px);border-radius:22px}
 .form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--mute);min-width:0}
 .form .full{grid-column:1/-1}
