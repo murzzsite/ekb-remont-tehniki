@@ -1,5 +1,5 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/R6Y3GHHCFX';
-const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=ff7b094abb45';
+const BOT_LINK = 'https://t.me/Sergey_96_remont_bot';
 (() => {
   const root = document.documentElement;
   root.classList.add('js');
