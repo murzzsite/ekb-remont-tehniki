@@ -1,0 +1,40 @@
+{
+  "siteName": "Ремонт бытовой техники Екатеринбург",
+  "siteUrl": "https://murzzsite.github.io/ekb-remont-tehniki",
+  "lang": "ru",
+  "repo": "murzzsite/ekb-remont-tehniki",
+  "ref": "R6Y3GHHCFX",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Полезные материалы",
+  "blogDescription": "Принимаем обращения по ремонту стиральных и посудомоечных машин, варочных панелей, духовок и холодильников. Выезд-диагностика по сайту 1 200 ₽.",
+  "homeTitle": "Полезные материалы",
+  "author": {
+    "name": "Ремонт бытовой техники Екатеринбург",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Обсудить ваш вопрос",
+  "ctaText": "Принимаем обращения по ремонту стиральных и посудомоечных машин, варочных панелей, духовок и холодильников. Выезд-диагностика по сайту 1 200 ₽.",
+  "ctaButton": "Связаться",
+  "ctaUrl": "/#leadForm",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 3,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "ef6eced5185bd21d15c2bfa6e2656fff",
+  "previewSecret": "cd01991a1fc15b90",
+  "theme": {
+    "accent": "#13795B",
+    "bg": "#F3F4EE",
+    "surface": "#fff",
+    "ink": "#172D2A",
+    "soft": "#475A55",
+    "line": "#DADFD6",
+    "accent-soft": "#EEF3EE",
+    "text": "#172D2A"
+  }
+}

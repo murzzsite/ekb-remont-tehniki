@@ -1,0 +1,72 @@
+{
+  "site": "https://murzzsite.github.io/ekb-remont-tehniki",
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "ny2027-01",
+      "path": "articles/ny2027-01.md",
+      "title": "Что сообщить при поломке стиральной машины",
+      "description": "Запишите марку, модель, симптом и когда он появился; не разбирайте прибор самостоятельно.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/5aff51b6c8e3/ny2027-01/"
+    },
+    {
+      "slug": "ny2027-02",
+      "path": "articles/ny2027-02.md",
+      "title": "Посудомоечная машина перестала работать",
+      "description": "Отключите использование при течи или запахе гари; уточните модель и ошибку для мастера.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/7ecadc5b3f15/ny2027-02/"
+    },
+    {
+      "slug": "ny2027-03",
+      "path": "articles/ny2027-03.md",
+      "title": "Холодильник не охлаждает",
+      "description": "Зафиксируйте, когда заметили проблему, температуру и состояние питания, без вскрытия корпуса.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/db45aa10fb0e/ny2027-03/"
+    },
+    {
+      "slug": "ny2027-04",
+      "path": "articles/ny2027-04.md",
+      "title": "Как подготовиться к выезду мастера",
+      "description": "Освободите доступ к прибору и сообщите район, модель и замеченные симптомы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/37389699bddd/ny2027-04/"
+    },
+    {
+      "slug": "ny2027-05",
+      "path": "articles/ny2027-05.md",
+      "title": "Что означает диагностика",
+      "description": "Мастер определяет причину и обсуждает дальнейшие работы; заранее уточните стоимость выезда-диагностики.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/550161a054af/ny2027-05/"
+    },
+    {
+      "slug": "ny2027-06",
+      "path": "articles/ny2027-06.md",
+      "title": "Плита или духовка работает нестабильно",
+      "description": "При запахе газа, гари, искрах или подозрении на опасность прекратите использование и обратитесь к соответствующей службе.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/12d0bd71200c/ny2027-06/"
+    },
+    {
+      "slug": "ny2027-07",
+      "path": "articles/ny2027-07.md",
+      "title": "Как не покупать лишние запчасти",
+      "description": "Сначала уточните причину неисправности и согласуйте стоимость необходимых работ.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/a7bd006d35f8/ny2027-07/"
+    },
+    {
+      "slug": "ny2027-08",
+      "path": "articles/ny2027-08.md",
+      "title": "Что проверить после ремонта",
+      "description": "Уточните, что было выполнено, как проверен прибор и какие рекомендации мастер дал на будущее.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ekb-remont-tehniki/blog/preview/23a1578a209b/ny2027-08/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
